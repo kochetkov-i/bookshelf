@@ -7,5 +7,5 @@ from books.models import Book
 class BooksAdmin(admin.ModelAdmin):
     list_display = ["title", "author_full_name", "year_of_publishing", "copies_printed", "description_preview"]
 
-    def description_preview(self, obj):
+    def description_preview(self, obj) -> str:
         return f"{obj.short_description[:30]}..."

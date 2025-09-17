@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ title }}</title>
+    <style>
+        html, body {
+          height: 100%;
+          margin: 0;
+        }
+        body {
+          display: grid;
+          place-items: center;
+        }
+        .center {
+          width: 500px;
+        }
+    </style>
+</head>
+<body>
+    <div class="center">
+      {% block content %}
+      {% endblock %}
+    </div>
+</body>
+</html>
