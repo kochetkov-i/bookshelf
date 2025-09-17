@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<table>
+  <tr>
+    <td>Название: </td>
+    <td>{{ book.title }}</td>
+  </tr>
+  <tr>
+    <td>Автор: </td>
+    <td>{{ book.author_full_name }}</td>
+  </tr>
+  <tr>
+    <td>Год публикации: </td>
+    <td>{{ book.year_of_publishing }}</td>
+  </tr>
+  <tr>
+    <td>Тираж: </td>
+    <td>{{ book.copies_printed }}</td>
+  </tr>
+  <tr>
+    <td>Краткое описание: </td>
+    <td>{{ book.short_description }}</td>
+  </tr>
+</table>
+{% endblock %}

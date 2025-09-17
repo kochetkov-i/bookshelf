@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<table>
+  {% for book in books %}
+  <tr>
+    <td>{{ book.title }}</td>
+    <td>
+      <a href="{% url 'book_details' book.id %}">Открыть</a>
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}
